@@ -268,6 +268,7 @@ def draw_header_footer(canvas, doc):
     canvas.setFont("Helvetica", 7.6)
     canvas.setFillColor(MUTED)
     canvas.drawString(18 * mm, 9 * mm, "Presented by Dhia Gdara  |  M2 Data Science Master")
+    canvas.drawRightString(w - 18 * mm, 9 * mm, f"{doc.page}")
     canvas.restoreState()
 
 
